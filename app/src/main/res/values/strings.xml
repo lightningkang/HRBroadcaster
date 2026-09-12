@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HR Broadcaster</string>
+    <string name="start_broadcast">Start Broadcast</string>
+    <string name="stop_broadcast">Stop Broadcast</string>
+    <string name="idle">Idle</string>
+    <string name="starting">Starting…</string>
+    <string name="stopped">Stopped</string>
+    <string name="no_rr_yet">Waiting for sensor…</string>
+    <string name="permissions_ok">Permissions granted — tap to start</string>
+    <string name="permissions_missing">Some permissions were denied</string>
+</resources>

@@ -1,0 +1,23 @@
+# Gradle
+.gradle/
+build/
+.kotlin/
+
+# Local configuration (machine-specific)
+local.properties
+
+# Signing keys - NEVER commit
+app/release.keystore
+*.keystore
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Android
+*.apk
+*.aab
+captures/
+.cxx/
+*.log
