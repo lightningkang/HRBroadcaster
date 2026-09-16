@@ -26,6 +26,16 @@ The app reads heart rate (BPM) and R-R intervals (IBI) from the watch's optical 
 
 The project uses Gradle with Kotlin DSL. The Gradle wrapper (`gradlew`) is included.
 
+### Obtaining the Samsung Health Sensor SDK
+
+The app depends on Samsung's proprietary `samsung-health-sensor-api` AAR, which is **not** distributed with this repo. You must obtain it yourself and place it in `app/libs/` before building.
+
+1. Go to the [Samsung Health Sensor SDK](https://developer.samsung.com/health/sensor) page on Samsung Developer.
+2. Download the latest `samsung-health-sensor-api.aar`. Downloading requires accepting the *Samsung Health Partner Service & SDK License Agreement*.
+3. Place the file at `app/libs/samsung-health-sensor-api-<version>.aar` (e.g. `samsung-health-sensor-api-1.4.1.aar`).
+
+The file is intentionally git-ignored (proprietary, not redistributable). The build picks up any `*.aar` in `app/libs/`.
+
 ### Debug build
 
 ```sh
@@ -91,7 +101,7 @@ app/
   src/main/res/layout/
     activity_main.xml            — Single-activity layout
   libs/
-    samsung-health-sensor-api-1.4.1.aar  — Samsung Health Sensor SDK (vendored)
+    samsung-health-sensor-api-1.4.1.aar  — Samsung Health Sensor SDK (download; see Building)
 ```
 
 ## How It Works
