@@ -10,6 +10,9 @@ local.properties
 app/release.keystore
 *.keystore
 
+# Samsung Health Sensor SDK - proprietary, licensed use only, do not redistribute
+app/libs/samsung-health-sensor-api-*.aar
+
 # IDE
 .idea/
 *.iml
